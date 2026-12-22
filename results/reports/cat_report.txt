@@ -1,0 +1,46 @@
+ANIMAL EXPLORER REPORT
+Target category: Cat
+Image: 01603.jpg
+Predicted animal: Cat
+Confidence: 0.9989
+Evidence status: sufficient
+
+============================================================
+ANIMAL EXPLORER REPORT: CAT
+============================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Predicted animal: Cat
+Model confidence: 99.89%
+
+2. RETRIEVED KNOWLEDGE
+------------------------------------------------------------
+
+1. Identification
+Cat. The domestic cat (Felis catus) is a small carnivorous mammal in the family Felidae. Cats have flexible bodies, whiskers, retractable claws on most toes, and forward-facing eyes. They have excellent balance and agile movements. Domestic cats vary greatly in fur color, pattern, hair length, and body size.
+
+2. Habitat and distribution
+Cat. Domestic cats live with people in homes, farms, villages, and cities across much of the world. Free-ranging and feral cats may also live in rural areas and other landscapes. Their widespread distribution results from long-term association with humans rather than a single natural wild habitat. Cats require access to food, water, shelter, and safe resting places.
+
+3. Diet and feeding
+Cat. Cats are obligate carnivores, meaning their nutritional needs depend on nutrients normally supplied by animal-based food. Their natural hunting behavior targets small mammals, birds, and other small animals. Pet cats are typically fed formulated diets intended to provide necessary nutrients. The fact that cats sometimes chew plants does not make them herbivores.
+
+4. Behavior and communication
+Cat. Cats communicate using body posture, tail position, vocalizations, scent marking, and facial expressions. They often groom their coats and spend substantial time resting. Many cats are active around dawn and dusk, though household routines influence activity. Scratching can help maintain claws and communicate through visual and scent marks.
+
+5. Ecological role and interesting facts
+Cat. Cats have lived alongside people for thousands of years and historically helped control rodents. Their whiskers provide sensory information near the face, and their hearing can detect high-frequency sounds. Outdoors, predation by free-ranging cats can affect wildlife, especially small birds and mammals. Responsible pet care includes appropriate nutrition and veterinary care.
+
+3. INFORMATION SOURCES
+------------------------------------------------------------
+- BBC Earth - Cat facts; NCBI Taxonomy - Felis catus
+
+4. RELIABILITY NOTE
+------------------------------------------------------------
+This report is based on the image classification result and the retrieved knowledge base documents.
+The confidence score represents the model's prediction confidence, not a guarantee of correctness.
+
+============================================================
+END OF REPORT
+============================================================

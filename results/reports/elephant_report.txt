@@ -1,0 +1,46 @@
+ANIMAL EXPLORER REPORT
+Target category: Elephant
+Image: 12403.jpg
+Predicted animal: Elephant
+Confidence: 1.0000
+Evidence status: sufficient
+
+============================================================
+ANIMAL EXPLORER REPORT: ELEPHANT
+============================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Predicted animal: Elephant
+Model confidence: 100.00%
+
+2. RETRIEVED KNOWLEDGE
+------------------------------------------------------------
+
+1. Habitat and distribution
+Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.
+
+2. Diet and feeding
+Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.
+
+3. Ecological role and interesting facts
+Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.
+
+4. Identification
+Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.
+
+5. Behavior and communication
+Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.
+
+3. INFORMATION SOURCES
+------------------------------------------------------------
+- World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant
+
+4. RELIABILITY NOTE
+------------------------------------------------------------
+This report is based on the image classification result and the retrieved knowledge base documents.
+The confidence score represents the model's prediction confidence, not a guarantee of correctness.
+
+============================================================
+END OF REPORT
+============================================================

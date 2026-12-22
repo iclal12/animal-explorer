@@ -1,0 +1,65 @@
+{
+    "dataset": "Rapidata/Animals-10",
+    "random_seed": 42,
+    "total_images": 23554,
+    "class_names": [
+        "Butterfly",
+        "Cat",
+        "Chicken",
+        "Cow",
+        "Dog",
+        "Elephant",
+        "Horse",
+        "Sheep",
+        "Spider",
+        "Squirrel"
+    ],
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "split_counts": {
+        "train": 16487,
+        "validation": 3533,
+        "test": 3534
+    },
+    "class_distribution": {
+        "train": {
+            "Dog": 3368,
+            "Spider": 3038,
+            "Chicken": 2095,
+            "Horse": 1818,
+            "Squirrel": 1260,
+            "Cow": 1258,
+            "Butterfly": 1122,
+            "Sheep": 963,
+            "Cat": 839,
+            "Elephant": 726
+        },
+        "validation": {
+            "Dog": 721,
+            "Spider": 651,
+            "Chicken": 449,
+            "Horse": 390,
+            "Squirrel": 270,
+            "Cow": 269,
+            "Butterfly": 240,
+            "Sheep": 207,
+            "Cat": 180,
+            "Elephant": 156
+        },
+        "test": {
+            "Dog": 722,
+            "Spider": 651,
+            "Chicken": 449,
+            "Horse": 390,
+            "Cow": 270,
+            "Squirrel": 270,
+            "Butterfly": 241,
+            "Sheep": 206,
+            "Cat": 180,
+            "Elephant": 155
+        }
+    }
+}

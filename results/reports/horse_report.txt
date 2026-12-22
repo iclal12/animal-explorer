@@ -1,0 +1,46 @@
+ANIMAL EXPLORER REPORT
+Target category: Horse
+Image: 13441.jpg
+Predicted animal: Horse
+Confidence: 0.9999
+Evidence status: sufficient
+
+============================================================
+ANIMAL EXPLORER REPORT: HORSE
+============================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Predicted animal: Horse
+Model confidence: 99.99%
+
+2. RETRIEVED KNOWLEDGE
+------------------------------------------------------------
+
+1. Diet and feeding
+Horse. Horses are herbivores that primarily eat grasses, hay, and other fibrous plant materials. Unlike cattle, they are hindgut fermenters: microbes in the cecum and colon help process plant fiber. Horses typically feed for many hours across the day. Diet changes must be managed carefully because their digestive systems are sensitive to abrupt changes.
+
+2. Identification
+Horse. The horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds.
+
+3. Ecological role and interesting facts
+Horse. Horses have been important in transportation, agriculture, sport, and companionship. Their leg anatomy and hooves support efficient movement over open terrain. Horses have a broad field of vision because their eyes are on the sides of the head. Regular hoof care and suitable exercise are essential for domestic horse welfare.
+
+4. Behavior and communication
+Horse. Horses are social animals that often form stable relationships in groups. As prey animals, they are attentive to sights and sounds and may flee perceived danger. They communicate through ear position, tail movement, posture, and vocalizations. Training uses learning and repetition, and handling should account for their size and flight responses.
+
+5. Habitat and distribution
+Horse. Domestic horses are kept on farms, ranches, pastures, and stables around the world. Feral horse populations also live in some grasslands and dry landscapes. Horses need appropriate forage, water, movement, and protection from hazardous weather. Pasture and stable management affect health, hoof condition, and well-being.
+
+3. INFORMATION SOURCES
+------------------------------------------------------------
+- Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care
+
+4. RELIABILITY NOTE
+------------------------------------------------------------
+This report is based on the image classification result and the retrieved knowledge base documents.
+The confidence score represents the model's prediction confidence, not a guarantee of correctness.
+
+============================================================
+END OF REPORT
+============================================================

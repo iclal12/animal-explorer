@@ -1,0 +1,9 @@
+{
+    "architecture": "ResNet18",
+    "device": "cuda",
+    "test_samples": 3534,
+    "accuracy": 0.9722693831352575,
+    "macro_precision": 0.9704987656658893,
+    "macro_recall": 0.9650415414439939,
+    "macro_f1": 0.9676864685743711
+}

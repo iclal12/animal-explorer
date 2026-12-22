@@ -1,0 +1,46 @@
+ANIMAL EXPLORER REPORT
+Target category: Dog
+Image: 07592.jpg
+Predicted animal: Dog
+Confidence: 0.9984
+Evidence status: sufficient
+
+============================================================
+ANIMAL EXPLORER REPORT: DOG
+============================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Predicted animal: Dog
+Model confidence: 99.84%
+
+2. RETRIEVED KNOWLEDGE
+------------------------------------------------------------
+
+1. Identification
+Dog. The domestic dog is a mammal in the family Canidae and is closely related to wolves. Dogs have four legs, fur or hair, a keen sense of smell, and teeth adapted for a varied animal-based diet. Breeds differ markedly in height, body build, ear shape, muzzle length, and coat. A single visual category called dog can therefore contain large variation.
+
+2. Habitat and distribution
+Dog. Dogs live alongside humans around the world in cities, villages, farms, and rural settlements. Working dogs may be found in fields, mountainous terrain, or specialized service settings. Their needs include shelter, food, clean water, movement, and social interaction. Feral and free-ranging dogs exist in some regions, but most domestic dogs are directly or indirectly associated with people.
+
+3. Ecological role and interesting facts
+Dog. Dogs assist people in companionship, search-and-rescue, guiding, detection, herding, and many other tasks. Their sense of smell is especially developed, which supports scent-based work. Dogs are highly diverse because of selective breeding. Responsible ownership includes training, veterinary care, exercise, and prevention of unwanted impacts on wildlife.
+
+4. Behavior and communication
+Dog. Dogs use barking, whining, posture, facial expressions, tail movement, scent, and body orientation to communicate. They can learn associations between cues and rewards, enabling training for companionship and work. Some breeds have strong herding, retrieving, guarding, or tracking tendencies, but individual temperament also depends on experience and environment.
+
+5. Diet and feeding
+Dog. Domestic dogs are generally flexible eaters and can digest a mix of animal and plant-derived ingredients when their diets are nutritionally complete. Their nutritional needs differ from those of obligate carnivores such as cats. Dogs should receive balanced food suitable for their age and health. Some human foods and substances are unsafe for dogs.
+
+3. INFORMATION SOURCES
+------------------------------------------------------------
+- Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds
+
+4. RELIABILITY NOTE
+------------------------------------------------------------
+This report is based on the image classification result and the retrieved knowledge base documents.
+The confidence score represents the model's prediction confidence, not a guarantee of correctness.
+
+============================================================
+END OF REPORT
+============================================================

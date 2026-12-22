@@ -1,0 +1,922 @@
+[
+    {
+        "animal": "Butterfly",
+        "question": "Where do butterflies live?",
+        "expected_id": "KB-01-02",
+        "retrieved_ids": [
+            "KB-01-02",
+            "KB-01-04",
+            "KB-01-05"
+        ],
+        "distances": [
+            0.27089691162109375,
+            0.4054134488105774,
+            0.418891966342926
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Butterfly",
+        "question": "What do butterflies eat?",
+        "expected_id": "KB-01-03",
+        "retrieved_ids": [
+            "KB-01-03",
+            "KB-01-06",
+            "KB-01-02"
+        ],
+        "distances": [
+            0.28886157274246216,
+            0.3612523078918457,
+            0.3660860061645508
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Cat",
+        "question": "Where do cats live?",
+        "expected_id": "KB-02-02",
+        "retrieved_ids": [
+            "KB-02-02",
+            "KB-02-06",
+            "KB-02-01"
+        ],
+        "distances": [
+            0.34482818841934204,
+            0.4710530638694763,
+            0.4803318977355957
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Cat",
+        "question": "What do cats eat?",
+        "expected_id": "KB-02-03",
+        "retrieved_ids": [
+            "KB-02-03",
+            "KB-02-01",
+            "KB-02-06"
+        ],
+        "distances": [
+            0.33590710163116455,
+            0.4639497995376587,
+            0.4841504693031311
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Chicken",
+        "question": "Where do chickens live?",
+        "expected_id": "KB-03-02",
+        "retrieved_ids": [
+            "KB-03-02",
+            "KB-03-01",
+            "KB-03-06"
+        ],
+        "distances": [
+            0.3034348487854004,
+            0.3614262342453003,
+            0.45073848962783813
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Chicken",
+        "question": "What do chickens eat?",
+        "expected_id": "KB-03-03",
+        "retrieved_ids": [
+            "KB-03-03",
+            "KB-03-06",
+            "KB-03-01"
+        ],
+        "distances": [
+            0.20903468132019043,
+            0.3123307228088379,
+            0.3595578670501709
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Cow",
+        "question": "Where do cows live?",
+        "expected_id": "KB-04-02",
+        "retrieved_ids": [
+            "KB-04-02",
+            "KB-04-04",
+            "KB-04-01"
+        ],
+        "distances": [
+            0.3758346438407898,
+            0.3874915838241577,
+            0.41174983978271484
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Cow",
+        "question": "What do cows eat?",
+        "expected_id": "KB-04-03",
+        "retrieved_ids": [
+            "KB-04-03",
+            "KB-04-04",
+            "KB-04-02"
+        ],
+        "distances": [
+            0.3030184507369995,
+            0.3779723644256592,
+            0.40154480934143066
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Dog",
+        "question": "Where do dogs live?",
+        "expected_id": "KB-05-02",
+        "retrieved_ids": [
+            "KB-05-02",
+            "KB-05-01",
+            "KB-05-05"
+        ],
+        "distances": [
+            0.31239497661590576,
+            0.521960437297821,
+            0.5647165179252625
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Dog",
+        "question": "What do dogs eat?",
+        "expected_id": "KB-05-03",
+        "retrieved_ids": [
+            "KB-05-03",
+            "KB-05-01",
+            "KB-05-06"
+        ],
+        "distances": [
+            0.3568041920661926,
+            0.5560336112976074,
+            0.5799462199211121
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Elephant",
+        "question": "Where do elephants live?",
+        "expected_id": "KB-06-02",
+        "retrieved_ids": [
+            "KB-06-02",
+            "KB-06-01",
+            "KB-06-03"
+        ],
+        "distances": [
+            0.22108834981918335,
+            0.38659369945526123,
+            0.41111040115356445
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Elephant",
+        "question": "What do elephants eat?",
+        "expected_id": "KB-06-03",
+        "retrieved_ids": [
+            "KB-06-03",
+            "KB-06-02",
+            "KB-06-01"
+        ],
+        "distances": [
+            0.2411121129989624,
+            0.4078875780105591,
+            0.4251673221588135
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Horse",
+        "question": "Where do horses live?",
+        "expected_id": "KB-07-02",
+        "retrieved_ids": [
+            "KB-07-02",
+            "KB-07-01",
+            "KB-07-03"
+        ],
+        "distances": [
+            0.34968727827072144,
+            0.41863590478897095,
+            0.4293307065963745
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Horse",
+        "question": "What do horses eat?",
+        "expected_id": "KB-07-03",
+        "retrieved_ids": [
+            "KB-07-03",
+            "KB-07-01",
+            "KB-07-02"
+        ],
+        "distances": [
+            0.2028898000717163,
+            0.46092694997787476,
+            0.4661672115325928
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Sheep",
+        "question": "Where do sheep live?",
+        "expected_id": "KB-08-02",
+        "retrieved_ids": [
+            "KB-08-02",
+            "KB-08-01",
+            "KB-08-05"
+        ],
+        "distances": [
+            0.30196577310562134,
+            0.38962632417678833,
+            0.4457892179489136
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Sheep",
+        "question": "What do sheep eat?",
+        "expected_id": "KB-08-03",
+        "retrieved_ids": [
+            "KB-08-03",
+            "KB-08-02",
+            "KB-08-05"
+        ],
+        "distances": [
+            0.24849897623062134,
+            0.3750065565109253,
+            0.39998435974121094
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Spider",
+        "question": "Where do spiders live?",
+        "expected_id": "KB-09-02",
+        "retrieved_ids": [
+            "KB-09-02",
+            "KB-09-01",
+            "KB-09-05"
+        ],
+        "distances": [
+            0.22888606786727905,
+            0.4257323741912842,
+            0.4500265121459961
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Spider",
+        "question": "What do spiders eat?",
+        "expected_id": "KB-09-03",
+        "retrieved_ids": [
+            "KB-09-03",
+            "KB-09-06",
+            "KB-09-02"
+        ],
+        "distances": [
+            0.24487268924713135,
+            0.33618760108947754,
+            0.3665921092033386
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Squirrel",
+        "question": "Where do squirrels live?",
+        "expected_id": "KB-10-02",
+        "retrieved_ids": [
+            "KB-10-02",
+            "KB-10-06",
+            "KB-10-01"
+        ],
+        "distances": [
+            0.23451948165893555,
+            0.3991338610649109,
+            0.40086591243743896
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Squirrel",
+        "question": "What do squirrels eat?",
+        "expected_id": "KB-10-03",
+        "retrieved_ids": [
+            "KB-10-03",
+            "KB-10-06",
+            "KB-10-01"
+        ],
+        "distances": [
+            0.19907128810882568,
+            0.37630999088287354,
+            0.4254760146141052
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 3
+    },
+    {
+        "animal": "Butterfly",
+        "question": "Where do butterflies live?",
+        "expected_id": "KB-01-02",
+        "retrieved_ids": [
+            "KB-01-02",
+            "KB-01-04",
+            "KB-01-05",
+            "KB-01-06",
+            "KB-01-01"
+        ],
+        "distances": [
+            0.27089691162109375,
+            0.4054134488105774,
+            0.418891966342926,
+            0.42141860723495483,
+            0.45357656478881836
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Butterfly",
+        "question": "What do butterflies eat?",
+        "expected_id": "KB-01-03",
+        "retrieved_ids": [
+            "KB-01-03",
+            "KB-01-06",
+            "KB-01-02",
+            "KB-01-04",
+            "KB-01-05"
+        ],
+        "distances": [
+            0.28886157274246216,
+            0.3612523078918457,
+            0.3660860061645508,
+            0.39971667528152466,
+            0.4134041666984558
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Cat",
+        "question": "Where do cats live?",
+        "expected_id": "KB-02-02",
+        "retrieved_ids": [
+            "KB-02-02",
+            "KB-02-06",
+            "KB-02-01",
+            "KB-02-05",
+            "KB-02-04"
+        ],
+        "distances": [
+            0.34482818841934204,
+            0.4710530638694763,
+            0.4803318977355957,
+            0.5183548331260681,
+            0.5379179120063782
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Cat",
+        "question": "What do cats eat?",
+        "expected_id": "KB-02-03",
+        "retrieved_ids": [
+            "KB-02-03",
+            "KB-02-01",
+            "KB-02-06",
+            "KB-02-04",
+            "KB-02-02"
+        ],
+        "distances": [
+            0.33590710163116455,
+            0.4639497995376587,
+            0.4841504693031311,
+            0.5558898448944092,
+            0.5631466507911682
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Chicken",
+        "question": "Where do chickens live?",
+        "expected_id": "KB-03-02",
+        "retrieved_ids": [
+            "KB-03-02",
+            "KB-03-01",
+            "KB-03-06",
+            "KB-03-04",
+            "KB-03-03"
+        ],
+        "distances": [
+            0.3034348487854004,
+            0.3614262342453003,
+            0.45073848962783813,
+            0.45359116792678833,
+            0.4696904420852661
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Chicken",
+        "question": "What do chickens eat?",
+        "expected_id": "KB-03-03",
+        "retrieved_ids": [
+            "KB-03-03",
+            "KB-03-06",
+            "KB-03-01",
+            "KB-03-04",
+            "KB-03-02"
+        ],
+        "distances": [
+            0.20903468132019043,
+            0.3123307228088379,
+            0.3595578670501709,
+            0.4248564839363098,
+            0.4407874345779419
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Cow",
+        "question": "Where do cows live?",
+        "expected_id": "KB-04-02",
+        "retrieved_ids": [
+            "KB-04-02",
+            "KB-04-04",
+            "KB-04-01",
+            "KB-04-06",
+            "KB-04-03"
+        ],
+        "distances": [
+            0.3758346438407898,
+            0.3874915838241577,
+            0.41174983978271484,
+            0.4551016092300415,
+            0.47671616077423096
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Cow",
+        "question": "What do cows eat?",
+        "expected_id": "KB-04-03",
+        "retrieved_ids": [
+            "KB-04-03",
+            "KB-04-04",
+            "KB-04-02",
+            "KB-04-06",
+            "KB-04-01"
+        ],
+        "distances": [
+            0.3030184507369995,
+            0.3779723644256592,
+            0.40154480934143066,
+            0.4062196612358093,
+            0.4113032817840576
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Dog",
+        "question": "Where do dogs live?",
+        "expected_id": "KB-05-02",
+        "retrieved_ids": [
+            "KB-05-02",
+            "KB-05-01",
+            "KB-05-05",
+            "KB-05-04",
+            "KB-05-06"
+        ],
+        "distances": [
+            0.31239497661590576,
+            0.521960437297821,
+            0.5647165179252625,
+            0.578183650970459,
+            0.5847352743148804
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Dog",
+        "question": "What do dogs eat?",
+        "expected_id": "KB-05-03",
+        "retrieved_ids": [
+            "KB-05-03",
+            "KB-05-01",
+            "KB-05-06",
+            "KB-05-02",
+            "KB-05-04"
+        ],
+        "distances": [
+            0.3568041920661926,
+            0.5560336112976074,
+            0.5799462199211121,
+            0.5848042368888855,
+            0.5885722041130066
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Elephant",
+        "question": "Where do elephants live?",
+        "expected_id": "KB-06-02",
+        "retrieved_ids": [
+            "KB-06-02",
+            "KB-06-01",
+            "KB-06-03",
+            "KB-06-06",
+            "KB-06-04"
+        ],
+        "distances": [
+            0.22108834981918335,
+            0.38659369945526123,
+            0.41111040115356445,
+            0.43641340732574463,
+            0.44022881984710693
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Elephant",
+        "question": "What do elephants eat?",
+        "expected_id": "KB-06-03",
+        "retrieved_ids": [
+            "KB-06-03",
+            "KB-06-02",
+            "KB-06-01",
+            "KB-06-06",
+            "KB-06-05"
+        ],
+        "distances": [
+            0.2411121129989624,
+            0.4078875780105591,
+            0.4251673221588135,
+            0.43215078115463257,
+            0.4971882104873657
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Horse",
+        "question": "Where do horses live?",
+        "expected_id": "KB-07-02",
+        "retrieved_ids": [
+            "KB-07-02",
+            "KB-07-01",
+            "KB-07-03",
+            "KB-07-06",
+            "KB-07-04"
+        ],
+        "distances": [
+            0.34968727827072144,
+            0.41863590478897095,
+            0.4293307065963745,
+            0.4692283272743225,
+            0.48408937454223633
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Horse",
+        "question": "What do horses eat?",
+        "expected_id": "KB-07-03",
+        "retrieved_ids": [
+            "KB-07-03",
+            "KB-07-01",
+            "KB-07-02",
+            "KB-07-06",
+            "KB-07-04"
+        ],
+        "distances": [
+            0.2028898000717163,
+            0.46092694997787476,
+            0.4661672115325928,
+            0.468772828578949,
+            0.4869718551635742
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Sheep",
+        "question": "Where do sheep live?",
+        "expected_id": "KB-08-02",
+        "retrieved_ids": [
+            "KB-08-02",
+            "KB-08-01",
+            "KB-08-05",
+            "KB-08-03",
+            "KB-08-04"
+        ],
+        "distances": [
+            0.30196577310562134,
+            0.38962632417678833,
+            0.4457892179489136,
+            0.4461771845817566,
+            0.4505664110183716
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Sheep",
+        "question": "What do sheep eat?",
+        "expected_id": "KB-08-03",
+        "retrieved_ids": [
+            "KB-08-03",
+            "KB-08-02",
+            "KB-08-05",
+            "KB-08-01",
+            "KB-08-06"
+        ],
+        "distances": [
+            0.24849897623062134,
+            0.3750065565109253,
+            0.39998435974121094,
+            0.4050205945968628,
+            0.4263545274734497
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Spider",
+        "question": "Where do spiders live?",
+        "expected_id": "KB-09-02",
+        "retrieved_ids": [
+            "KB-09-02",
+            "KB-09-01",
+            "KB-09-05",
+            "KB-09-03",
+            "KB-09-06"
+        ],
+        "distances": [
+            0.22888606786727905,
+            0.4257323741912842,
+            0.4500265121459961,
+            0.4580802917480469,
+            0.47620296478271484
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Spider",
+        "question": "What do spiders eat?",
+        "expected_id": "KB-09-03",
+        "retrieved_ids": [
+            "KB-09-03",
+            "KB-09-06",
+            "KB-09-02",
+            "KB-09-01",
+            "KB-09-05"
+        ],
+        "distances": [
+            0.24487268924713135,
+            0.33618760108947754,
+            0.3665921092033386,
+            0.3706139326095581,
+            0.4207226634025574
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Squirrel",
+        "question": "Where do squirrels live?",
+        "expected_id": "KB-10-02",
+        "retrieved_ids": [
+            "KB-10-02",
+            "KB-10-06",
+            "KB-10-01",
+            "KB-10-05",
+            "KB-10-03"
+        ],
+        "distances": [
+            0.23451948165893555,
+            0.3991338610649109,
+            0.40086591243743896,
+            0.4061606526374817,
+            0.4165876507759094
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    },
+    {
+        "animal": "Squirrel",
+        "question": "What do squirrels eat?",
+        "expected_id": "KB-10-03",
+        "retrieved_ids": [
+            "KB-10-03",
+            "KB-10-06",
+            "KB-10-01",
+            "KB-10-05",
+            "KB-10-02"
+        ],
+        "distances": [
+            0.19907128810882568,
+            0.37630999088287354,
+            0.4254760146141052,
+            0.4313344955444336,
+            0.43996894359588623
+        ],
+        "hit": 1,
+        "rank": 1,
+        "precision": 0.2,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "top_k": 5
+    }
+]

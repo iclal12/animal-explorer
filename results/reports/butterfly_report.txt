@@ -1,0 +1,46 @@
+ANIMAL EXPLORER REPORT
+Target category: Butterfly
+Image: 00000.jpg
+Predicted animal: Butterfly
+Confidence: 0.9975
+Evidence status: sufficient
+
+============================================================
+ANIMAL EXPLORER REPORT: BUTTERFLY
+============================================================
+
+1. CLASSIFICATION RESULTS
+------------------------------------------------------------
+Predicted animal: Butterfly
+Model confidence: 99.75%
+
+2. RETRIEVED KNOWLEDGE
+------------------------------------------------------------
+
+1. Habitat and distribution
+Butterfly. Butterflies occur in a wide range of terrestrial habitats, including gardens, meadows, grasslands, woodland edges, mountains, and tropical forests. A habitat must support both adults and caterpillars. Adults often need nectar-producing flowers, while the larvae depend on specific host plants. Butterfly diversity differs greatly across regions and climates.
+
+2. Ecological role and interesting facts
+Butterfly. Many butterflies visit flowers and may contribute to pollination. Their caterpillars provide food for birds and other animals, while adults are prey for many predators. Changes in butterfly populations can help researchers notice changes in local environments. The diversity of wing patterns reflects different evolutionary adaptations.
+
+3. Identification
+Butterfly. A butterfly is a winged insect related to moths. Adult butterflies typically have two pairs of wings, six legs, a three-part body, and antennae with enlarged tips. Their wings are covered in tiny scales that create colors and patterns. Different species can look very different in size, wing shape, and coloration.
+
+4. Behavior and adaptations
+Butterfly. Butterflies frequently bask in sunlight to warm their bodies before flight. Wing colors can aid camouflage, warning, or mate recognition. Some species migrate long distances; others remain within small areas. Butterflies detect environmental cues through their eyes and antennae. Not every butterfly migrates or has bright wings.
+
+5. Life cycle and reproduction
+Butterfly. Butterflies undergo complete metamorphosis with four stages: egg, larva (caterpillar), pupa (chrysalis), and adult. Females generally lay eggs on or near suitable host plants. Caterpillars grow by feeding and molting; the pupa undergoes major body reorganization before an adult emerges. Timing varies with species, temperature, and season.
+
+3. INFORMATION SOURCES
+------------------------------------------------------------
+- Australian Museum - Lepidoptera; BBC Earth - Butterfly facts
+
+4. RELIABILITY NOTE
+------------------------------------------------------------
+This report is based on the image classification result and the retrieved knowledge base documents.
+The confidence score represents the model's prediction confidence, not a guarantee of correctness.
+
+============================================================
+END OF REPORT
+============================================================
